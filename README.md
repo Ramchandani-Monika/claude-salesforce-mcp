@@ -106,7 +106,6 @@ https://api.salesforce.com/platform/mcp/v1/platform/sobject-all
 ## 📚 Resources
 
 - [Salesforce Hosted MCP Documentation](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide)
-- [Salesforce Developers Blog — Custom Apex as MCP Tool](https://developer.salesforce.com/blogs/2026/05/expose-custom-apex-as-a-hosted-mcp-tool-for-agents)
 - [sfdcgirl.com Blog](https://sfdcgirl.com)
 - [YouTube: SFDC Girl](https://www.youtube.com/c/SFDCGirl)
 
